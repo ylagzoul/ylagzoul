@@ -31,8 +31,8 @@ f
 </div>
 <hr>
 <div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=YOUSSF890&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&card_width=800" alt="YOUSSF890"  /> <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUSSF890&show_icons=true&locale=en&theme=dark&hide_border=true&card_width=800" alt="YOUSSF890"  /> <br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ylagzoul&show_icons=true&locale=en&layout=compact&theme=dark&hide_border=true&card_width=800" alt="ylagzoul"  /> <br>
+  <img src="https://github-readme-stats.vercel.app/api?username=ylagzoul&show_icons=true&locale=en&theme=dark&hide_border=true&card_width=800" alt="ylagzoul"  /> <br>
 </div>
 
 <div> <img src="https://komarev.com/ghpvc/?username=radouni-md&label=Profile%20views&color=0e75b6&style=flat" alt="ylagzoul" /> </div>
